@@ -21,4 +21,7 @@ public class Fruits implements ModInitializer {
 
 		LOGGER.info("Hello Fabric world!");
 	}
+	public Fruits() {
+		velocity.example.Item.ModItems.class.getName();
+	}
 }
